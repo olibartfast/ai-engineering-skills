@@ -1,0 +1,4 @@
+interface:
+  display_name: "Launch Subagents"
+  short_description: "Scope, isolate, run, and verify subagents in active sessions"
+  default_prompt: "Use $launch-subagents to decide whether to delegate or stay inline, launch scoped parallel or wave-based subagents safely, and verify and integrate their results."
