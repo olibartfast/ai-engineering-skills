@@ -10,35 +10,33 @@ Install a specific skill with `npx skills@latest add olibartfast/ai-engineering-
 
 Install one complete domain with `./scripts/install-ai-systems-skills.sh` or `./scripts/install-ai-coding-workflow-skills.sh`. Pass `--global` or `--agent codex` after the script name to change scope or target. The legacy `./scripts/install-ai-engineering-skills.sh` entry point still installs the original five AI systems skills.
 
-## AI Systems
+## Skill Catalog
 
-AI architecture, agent platforms, model selection, and model porting.
-
-| Skill | Purpose |
-| --- | --- |
-| [Design AI systems](ai-systems/design-ai-systems/) | Design production AI systems around measurable outcomes |
-| [Audit agent platforms](ai-systems/audit-agent-platform/) | Audit persistent agent platforms, authorization, sandboxing, and kill switches |
-| [Select hosted free models](ai-systems/select-opencode-free-models/) | Verify model privacy, availability, limits, and deprecations |
-| [Select local LLM models](ai-systems/select-local-llm-models/) | Size local models and inference engines against hardware budgets |
-| [Port models to C++](ai-systems/port-model-to-cpp/) | Port models with reproducible fixtures and parity gates |
-
-## AI Coding Workflows
-
-Methods, agent coordination, team practices, specifications, Git delivery, and cleanup.
+### AI Systems
 
 | Skill | Purpose |
 | --- | --- |
-| [Choose an agent workflow](ai-coding-workflows/choose-agent-workflow/) | Recommend an agent coordination setup |
-| [Orchestrate AI coding workflows](ai-coding-workflows/orchestrate-ai-coding-workflows/) | Design model-replaceable workflows with permissions and handoffs |
-| [Launch subagents](ai-coding-workflows/launch-subagents/) | Scope, launch, and verify agents during coding sessions |
-| [Adapt AI-assisted teamwork](ai-coding-workflows/adapt-ai-assisted-teamwork/) | Redesign team roles, decisions, delegation, and review |
-| [Select development methods](ai-coding-workflows/select-development-methodologies/) | Combine development and verification practices by risk |
-| [Apply spec-driven development](ai-coding-workflows/apply-spec-driven-development/) | Develop from living specifications and validation gates |
-| [Manage Gitflow](ai-coding-workflows/manage-gitflow-workflow/) | Manage feature, release, and hotfix branches |
-| [Manage trunk-based development](ai-coding-workflows/manage-trunk-based-development/) | Integrate small changes into a releasable trunk |
-| [Generate changelogs](ai-coding-workflows/generate-changelog/) | Draft release notes from Git history |
-| [Clean up merged branches](ai-coding-workflows/cleanup-merged-git-branches/) | Verify and remove merged branches |
-| [Clean up Brev jobs](ai-coding-workflows/cleanup-brev-job-instances/) | Preserve results and delete completed cloud instances |
+| [`design-ai-systems`](ai-systems/design-ai-systems/) | Design, review, and evolve production AI systems around measurable business outcomes |
+| [`audit-agent-platform`](ai-systems/audit-agent-platform/) | Audit persistent and multi-agent platforms across bursty compute, delegated auth, sandbox blast radius, and kill switches |
+| [`select-opencode-free-models`](ai-systems/select-opencode-free-models/) | Verify free-model privacy, region, availability, limits, and deprecations before assigning agent roles |
+| [`select-local-llm-models`](ai-systems/select-local-llm-models/) | Size and verify local GGUF, EXL3, FP8, and NVFP4 models against GPU VRAM or Mac unified memory using agentic benchmarks |
+| [`port-model-to-cpp`](ai-systems/port-model-to-cpp/) | Port PyTorch or Python vision models to native C++ with frozen contracts, reproducible fixtures, and parity gates |
+
+### AI Coding Workflows
+
+| Skill | Purpose |
+| --- | --- |
+| [`choose-agent-workflow`](ai-coding-workflows/choose-agent-workflow/) | Recommend a coordination setup and its trade-offs without executing the workflow |
+| [`orchestrate-ai-coding-workflows`](ai-coding-workflows/orchestrate-ai-coding-workflows/) | Design and execute model-replaceable coding workflows with explicit permissions, handoffs, and measurement |
+| [`launch-subagents`](ai-coding-workflows/launch-subagents/) | Scope, isolate, launch, coordinate, and verify subagents during active coding sessions across harnesses |
+| [`adapt-ai-assisted-teamwork`](ai-coding-workflows/adapt-ai-assisted-teamwork/) | Diagnose AI-era bottlenecks and redesign team composition, workflows, decision ownership, AI delegation, and review harnesses |
+| [`select-development-methodologies`](ai-coding-workflows/select-development-methodologies/) | Select and layer demonstration-, behavior-, prompt-, test-, spec-, acceptance-, and eval-driven practices by risk and artifact type |
+| [`apply-spec-driven-development`](ai-coding-workflows/apply-spec-driven-development/) | Develop features from living project and feature specs with thin phases and validation defined before implementation |
+| [`manage-gitflow-workflow`](ai-coding-workflows/manage-gitflow-workflow/) | Manage Gitflow features, releases, and hotfixes with safe integration, tagging, and back-merges |
+| [`manage-trunk-based-development`](ai-coding-workflows/manage-trunk-based-development/) | Integrate small changes into a releasable trunk with short-lived branches, feature flags, and trunk-first release fixes |
+| [`generate-changelog`](ai-coding-workflows/generate-changelog/) | Draft Keep a Changelog release notes from git history with semver guidance |
+| [`cleanup-merged-git-branches`](ai-coding-workflows/cleanup-merged-git-branches/) | Verify branches are merged into develop, then delete them locally and remotely |
+| [`cleanup-brev-job-instances`](ai-coding-workflows/cleanup-brev-job-instances/) | Preserve completed job results, then delete and verify removal of the NVIDIA Brev instance |
 
 ## Manual Installation
 
