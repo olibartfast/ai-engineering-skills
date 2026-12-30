@@ -1,0 +1,4 @@
+interface:
+  display_name: "Port a Model to C++"
+  short_description: "Port vision models to C++ with proven parity"
+  default_prompt: "Use $port-model-to-cpp to decide where this model port belongs, freeze its contract and reference fixtures, and verify parity before optimizing."
