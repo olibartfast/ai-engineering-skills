@@ -8,7 +8,7 @@ Install all skills with `npx skills@latest add olibartfast/ai-engineering-skills
 
 Install a specific skill with `npx skills@latest add olibartfast/ai-engineering-skills --skill design-ai-systems --agent codex --yes`.
 
-Install one complete domain with `./scripts/install-ai-systems-skills.sh` or `./scripts/install-ai-coding-workflow-skills.sh`. Pass `--global` or `--agent codex` after the script name to change scope or target.
+Install one complete domain with `./scripts/install-ai-systems-skills.sh` or `./scripts/install-ai-coding-workflow-skills.sh`. Pass `--global` or `--agent codex` after the script name to change scope or target. The legacy `./scripts/install-ai-engineering-skills.sh` entry point still installs the original five AI systems skills.
 
 ## AI Systems
 
@@ -39,6 +39,15 @@ Methods, agent coordination, team practices, specifications, Git delivery, and c
 | [Generate changelogs](ai-coding-workflows/generate-changelog/) | Draft release notes from Git history |
 | [Clean up merged branches](ai-coding-workflows/cleanup-merged-git-branches/) | Verify and remove merged branches |
 | [Clean up Brev jobs](ai-coding-workflows/cleanup-brev-job-instances/) | Preserve results and delete completed cloud instances |
+
+## Manual Installation
+
+Copy a complete skill directory into the skills directory used by your agent. Keep its references, scripts, and assets alongside `SKILL.md`.
+
+```bash
+cp -r ai-systems/design-ai-systems ~/.codex/skills/
+cp -r ai-coding-workflows/launch-subagents ~/.codex/skills/
+```
 
 For the agent coordination guide, see [Choose Agent Workflow](ai-coding-workflows/choose-agent-workflow/README.md).
 
