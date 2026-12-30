@@ -62,7 +62,7 @@ mappings as a dated snapshot (**December 2026**) and verify against your install
   intermediate outputs off the main context thread, and pairing delegation with objective
   verification.
 
-- **Sibling skills in `olibartfast/skills`:**
+- **Sibling skills in `olibartfast/engineering-workflow-skills`:**
   - `choose-agent-workflow` — advice-only coordination selection and topology trade-offs.
   - `orchestrate-ai-coding-workflows` — long-lived model-replaceable workflow contracts,
     same-model delegation trap, context relocation, deny-by-default permissions, and controlled
