@@ -1,52 +1,132 @@
 # AI Engineering Skills
 
-Portable skills for building AI systems and using AI to build software. Each package can be installed independently with the skills CLI.
+Portable agent skills in two domains: AI systems and AI coding workflows. Each skill can be installed independently with the skills CLI.
 
 ## Install
 
-Install every skill:
+Install all skills with `npx skills@latest add olibartfast/ai-engineering-skills --all`.
 
-```bash
-npx skills@latest add olibartfast/ai-engineering-skills --all
-```
+Install a specific skill with `npx skills@latest add olibartfast/ai-engineering-skills --skill design-ai-systems --agent codex --yes`.
 
-Install by domain with the bundled scripts:
-
-```bash
-./scripts/install-ai-systems-skills.sh
-./scripts/install-ai-coding-workflow-skills.sh
-```
-
-Pass CLI options such as `--global` or `--agent codex` after either script name.
+Install one complete domain with `./scripts/install-ai-systems-skills.sh` or `./scripts/install-ai-coding-workflow-skills.sh`. Pass `--global` or `--agent codex` after the script name to change scope or target.
 
 ## AI Systems
 
-Design and audit AI systems, choose hosted or local models, and port models to C++ with output parity.
+AI architecture, agent platforms, model selection, and model porting.
 
-- `ai-systems/design-ai-systems`
-- `ai-systems/audit-agent-platform`
-- `ai-systems/select-opencode-free-models`
-- `ai-systems/select-local-llm-models`
-- `ai-systems/port-model-to-cpp`
+| Skill | Purpose |
+| --- | --- |
+| [Design AI systems](ai-systems/design-ai-systems/) | Design production AI systems around measurable outcomes |
+| [Audit agent platforms](ai-systems/audit-agent-platform/) | Audit persistent agent platforms, authorization, sandboxing, and kill switches |
+| [Select hosted free models](ai-systems/select-opencode-free-models/) | Verify model privacy, availability, limits, and deprecations |
+| [Select local LLM models](ai-systems/select-local-llm-models/) | Size local models and inference engines against hardware budgets |
+| [Port models to C++](ai-systems/port-model-to-cpp/) | Port models with reproducible fixtures and parity gates |
 
 ## AI Coding Workflows
 
-Choose development methods, coordinate coding agents and teams, use living specs, and manage delivery.
+Methods, agent coordination, team practices, specifications, Git delivery, and cleanup.
 
-- `ai-coding-workflows/choose-agent-workflow`
-- `ai-coding-workflows/orchestrate-ai-coding-workflows`
-- `ai-coding-workflows/launch-subagents`
-- `ai-coding-workflows/adapt-ai-assisted-teamwork`
-- `ai-coding-workflows/select-development-methodologies`
-- `ai-coding-workflows/apply-spec-driven-development`
-- `ai-coding-workflows/manage-gitflow-workflow`
-- `ai-coding-workflows/manage-trunk-based-development`
-- `ai-coding-workflows/generate-changelog`
-- `ai-coding-workflows/cleanup-merged-git-branches`
-- `ai-coding-workflows/cleanup-brev-job-instances`
+| Skill | Purpose |
+| --- | --- |
+| [Choose an agent workflow](ai-coding-workflows/choose-agent-workflow/) | Recommend an agent coordination setup |
+| [Orchestrate AI coding workflows](ai-coding-workflows/orchestrate-ai-coding-workflows/) | Design model-replaceable workflows with permissions and handoffs |
+| [Launch subagents](ai-coding-workflows/launch-subagents/) | Scope, launch, and verify agents during coding sessions |
+| [Adapt AI-assisted teamwork](ai-coding-workflows/adapt-ai-assisted-teamwork/) | Redesign team roles, decisions, delegation, and review |
+| [Select development methods](ai-coding-workflows/select-development-methodologies/) | Combine development and verification practices by risk |
+| [Apply spec-driven development](ai-coding-workflows/apply-spec-driven-development/) | Develop from living specifications and validation gates |
+| [Manage Gitflow](ai-coding-workflows/manage-gitflow-workflow/) | Manage feature, release, and hotfix branches |
+| [Manage trunk-based development](ai-coding-workflows/manage-trunk-based-development/) | Integrate small changes into a releasable trunk |
+| [Generate changelogs](ai-coding-workflows/generate-changelog/) | Draft release notes from Git history |
+| [Clean up merged branches](ai-coding-workflows/cleanup-merged-git-branches/) | Verify and remove merged branches |
+| [Clean up Brev jobs](ai-coding-workflows/cleanup-brev-job-instances/) | Preserve results and delete completed cloud instances |
 
-For C++ build, architecture and testing see [cpp-engineering-skills](https://github.com/olibartfast/cpp-engineering-skills). For profiling and CPU/CUDA tuning see [performance-engineering-skills](https://github.com/olibartfast/performance-engineering-skills).
+For the agent coordination guide, see [Choose Agent Workflow](ai-coding-workflows/choose-agent-workflow/README.md).
+
+For C++ build and testing, see [C++ Engineering Skills](https://github.com/olibartfast/cpp-engineering-skills). For profiling and CPU/CUDA tuning, see [Performance Engineering Skills](https://github.com/olibartfast/performance-engineering-skills).
 
 ## Sources
 
-The skills adapt the sources documented in each package. Model parity guidance is informed by the original C++ inference work. The workflow skills cite the source material in their references and retain the original installation and verification guidance.
+
+The agent platform audit skill operationalizes Katelyn Lesse's
+[The new set of problems for engineers to solve](https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve)
+into a review and hardening checklist, adapted rather than reproduced. It covers
+bursty stateful infrastructure, delegated authorization, sandbox blast radius,
+and observability with kill switches for persistent multi-agent systems.
+
+The OpenCode free-model skill is based on
+[OpenCode Console models](https://opencode.ai/docs/console/models/) and live
+reachability probes. Free-model terms, regional availability, and the catalog
+change frequently, so the skill records a dated snapshot and requires
+re-verification rather than pinning a permanent recommendation.
+
+The local-model selection skill is based on the
+[OpenEvals Local LLM Leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard),
+its methodology, and [`NielsRogge/harbor-hf-jobs`](https://github.com/NielsRogge/harbor-hf-jobs).
+The leaderboard benchmarks specific quants, engines, and hardware configurations
+on DeepSWE and Terminal-Bench, and its index is a preview that updates
+frequently; the skill records a dated snapshot and requires live re-verification
+rather than pinning a permanent recommendation.
+
+
+The AI coding workflow skill is based on
+[AI Coding Workflows: From Cloud to Local](https://olibartfast.ninja/blog/ai-coding-workflows-cloud-to-local.html),
+adapted into an agent skill rather than reproduced. It is based on and informed by the
+DeepLearning.AI short course
+[AI Coding Workflows: From Cloud to Local](https://www.deeplearning.ai/short-courses/ai-coding-workflows-from-cloud-to-local/)
+and its [companion repository](https://github.com/https-deeplearning-ai/sc-ai-coding-workflows-files).
+
+The subagent launch skill reconciles official subagent documentation for
+[OpenCode V2](https://opencode.ai/docs/agents/),
+[Claude Code](https://code.claude.com/docs/en/sub-agents), and
+[OpenAI Codex](https://developers.openai.com/codex/agent-configuration/subagents.md) with
+dependency-ordered wave execution and consensus-review patterns (such as
+[`am-will/swarms`](https://github.com/am-will/swarms)), adapting them with single-writer git/file
+isolation, parent-owned verification gates, and cross-harness caveats recorded in
+[ai-coding-workflows/launch-subagents/references/sources.md](launch-subagents/references/sources.md).
+
+The AI-assisted teamwork skill is based on the DeepLearning.AI short course
+[Adapting Teamwork for AI-Assisted Software Development](https://www.deeplearning.ai/courses/adapting-teamwork-for-ai-assisted-software-development),
+built in partnership with Microsoft and taught by Adrián González Sánchez. It adapts the
+course's six-factor evaluation framework, team patterns, decision-ownership models, and
+bottleneck interventions into a review workflow rather than reproducing the course. It is
+further informed by Andrew Ng's [The Batch, Issue 349](https://www.deeplearning.ai/the-batch/issue-349),
+[WSJ reporting on human-AI pods](https://www.wsj.com/cio-journal/your-work-team-is-now-a-pod-and-your-co-workers-are-ai-agents-f51994f5),
+[Forbes Technology Council's pod commentary](https://www.forbes.com/councils/forbestechcouncil/2025/12/30/how-ai-first-pod-structures-are-reshaping-traditional-hierarchies),
+[GeekWire's report on Nadella's "managers of infinite minds"](https://www.geekwire.com/2026/satya-nadellas-new-metaphor-for-the-ai-age-we-are-becoming-managers-of-infinite-minds),
+[Agentic Engineering's AI harness article](https://newsletter.agentengineering.co/p/ai-harness-for-software-engineering),
+the [Claude Code team's code-review practice](https://claude.dev/blog/solving-code-review-at-anthropic),
+and a practitioner guide to layering [TDD, BDD, ADD, SDD, and EDD](https://dev.to/iamyuvaraj/tdd-bdd-add-sdd-edd-which-do-you-actually-need-a-practical-guide-for-the-ai-era-3n45).
+The book [Managing AI Projects](https://www.oreilly.com/library/view/managing-ai-projects/9798341641006)
+by Malini Jain Runtasewee and Adrián González Sánchez is included as further reading. Links,
+usage notes, and evidence caveats are recorded in
+[ai-coding-workflows/adapt-ai-assisted-teamwork/references/sources.md](adapt-ai-assisted-teamwork/references/sources.md).
+
+The spec-driven development skill is based on
+[AI Spec-Driven Development Workflow](https://olibartfast.ninja/blog/ai-spec-driven-development-workflow.html),
+adapted into an agent skill rather than reproduced. It is also informed by the
+DeepLearning.AI short course [Spec-Driven Development with Coding Agents](https://www.deeplearning.ai/short-courses/spec-driven-development-with-coding-agents/)
+and its
+[companion repository](https://github.com/https-deeplearning-ai/sc-spec-driven-development-files).
+
+The development-methodology selection skill synthesizes a comparison of Demonstration-Driven,
+Behavior-Driven, Prompt-Driven, Test-Driven, and Specification-Driven Development with
+Yuvaraj's practitioner guide
+[TDD, BDD, ADD, SDD, EDD: Which Do You Actually Need? A Practical Guide for the AI Era](https://dev.to/iamyuvaraj/tdd-bdd-add-sdd-edd-which-do-you-actually-need-a-practical-guide-for-the-ai-era-3n45)
+(DEV Community, October 29, 2026), which adds Acceptance-Driven (ADD/ATDD) and Eval-Driven
+Development. It treats the practices as complementary layers and records acronym and evidence
+caveats in
+[ai-coding-workflows/select-development-methodologies/references/sources.md](select-development-methodologies/references/sources.md).
+
+The Gitflow workflow skill is based on
+[Atlassian's Gitflow Workflow tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow),
+adapted into operational guidance with explicit safety and verification gates. It retains
+the tutorial's warning that Gitflow is a legacy workflow rather than a default for modern CI/CD.
+
+The trunk-based development skill is based on
+[Atlassian's Trunk-based development guide](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
+and the [Trunk Based Development site](https://trunkbaseddevelopment.com/) by Paul Hammant
+and contributors, including its guidance on short-lived change branches, branch for release,
+and release from trunk. It also draws on Toptal's
+[Trunk-based Development vs. Git Flow](https://www.toptal.com/developers/software/trunk-based-development-git-flow)
+for decision trade-offs and the GitHub Flow comparison. It adds authorization boundaries,
+trunk-first backport rules, and explicit local/remote/deployed verification steps.
