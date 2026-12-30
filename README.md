@@ -91,7 +91,7 @@ The subagent launch skill reconciles official subagent documentation for
 dependency-ordered wave execution and consensus-review patterns (such as
 [`am-will/swarms`](https://github.com/am-will/swarms)), adapting them with single-writer git/file
 isolation, parent-owned verification gates, and cross-harness caveats recorded in
-[ai-coding-workflows/launch-subagents/references/sources.md](launch-subagents/references/sources.md).
+[ai-coding-workflows/launch-subagents/references/sources.md](ai-coding-workflows/launch-subagents/references/sources.md).
 
 The AI-assisted teamwork skill is based on the DeepLearning.AI short course
 [Adapting Teamwork for AI-Assisted Software Development](https://www.deeplearning.ai/courses/adapting-teamwork-for-ai-assisted-software-development),
@@ -108,7 +108,7 @@ and a practitioner guide to layering [TDD, BDD, ADD, SDD, and EDD](https://dev.t
 The book [Managing AI Projects](https://www.oreilly.com/library/view/managing-ai-projects/9798341641006)
 by Malini Jain Runtasewee and Adrián González Sánchez is included as further reading. Links,
 usage notes, and evidence caveats are recorded in
-[ai-coding-workflows/adapt-ai-assisted-teamwork/references/sources.md](adapt-ai-assisted-teamwork/references/sources.md).
+[ai-coding-workflows/adapt-ai-assisted-teamwork/references/sources.md](ai-coding-workflows/adapt-ai-assisted-teamwork/references/sources.md).
 
 The spec-driven development skill is based on
 [AI Spec-Driven Development Workflow](https://olibartfast.ninja/blog/ai-spec-driven-development-workflow.html),
@@ -124,7 +124,7 @@ Yuvaraj's practitioner guide
 (DEV Community, October 29, 2026), which adds Acceptance-Driven (ADD/ATDD) and Eval-Driven
 Development. It treats the practices as complementary layers and records acronym and evidence
 caveats in
-[ai-coding-workflows/select-development-methodologies/references/sources.md](select-development-methodologies/references/sources.md).
+[ai-coding-workflows/select-development-methodologies/references/sources.md](ai-coding-workflows/select-development-methodologies/references/sources.md).
 
 The Gitflow workflow skill is based on
 [Atlassian's Gitflow Workflow tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow),
