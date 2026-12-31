@@ -1,0 +1,4 @@
+interface:
+  display_name: "Select Project Skill Stack"
+  short_description: "Recommend greenfield or brownfield skill bundles"
+  default_prompt: "Use $select-project-skill-stack to recommend which skills to combine for my greenfield or brownfield project, in what order, and which to skip."

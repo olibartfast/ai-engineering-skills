@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 exec npx skills@latest add olibartfast/ai-engineering-skills \
+  --skill select-project-skill-stack \
   --skill orchestrate-ai-coding-workflows \
   --skill launch-subagents \
   --skill adapt-ai-assisted-teamwork \

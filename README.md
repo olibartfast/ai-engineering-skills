@@ -26,6 +26,7 @@ Install one complete domain with `./scripts/install-ai-systems-skills.sh` or `./
 
 | Skill | Purpose |
 | --- | --- |
+| [`select-project-skill-stack`](ai-coding-workflows/select-project-skill-stack/) | Recommend which skills to combine for a greenfield or brownfield project, in what order, and which to skip |
 | [`choose-agent-workflow`](ai-coding-workflows/choose-agent-workflow/) | Recommend a coordination setup and its trade-offs without executing the workflow |
 | [`orchestrate-ai-coding-workflows`](ai-coding-workflows/orchestrate-ai-coding-workflows/) | Design and execute model-replaceable coding workflows with explicit permissions, handoffs, and measurement |
 | [`launch-subagents`](ai-coding-workflows/launch-subagents/) | Scope, isolate, launch, coordinate, and verify subagents during active coding sessions across harnesses |
@@ -123,6 +124,11 @@ Yuvaraj's practitioner guide
 Development. It treats the practices as complementary layers and records acronym and evidence
 caveats in
 [ai-coding-workflows/select-development-methodologies/references/sources.md](ai-coding-workflows/select-development-methodologies/references/sources.md).
+
+The project skill stack selection skill is a routing synthesis over the catalog's own skills
+and boundary notes. It selects, orders, and prunes greenfield and brownfield bundles rather
+than adapting an external source; when the catalog changes, its skill names should be verified
+against the tables above and the owning skills' boundary sections.
 
 The Gitflow workflow skill is based on
 [Atlassian's Gitflow Workflow tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow),
