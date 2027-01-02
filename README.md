@@ -2,13 +2,26 @@
 
 Portable agent skills in two domains: AI systems and AI coding workflows. Each skill can be installed independently with the skills CLI.
 
+## Install globally for Codex
+
+Run this command from any directory to make every skill in this repository available
+to Codex across your projects. You need Node.js and `npx`.
+
+```bash
+npx --yes skills@latest add olibartfast/ai-engineering-skills --global --agent codex --skill '*' --yes
+```
+
+Open Codex in another project and type `$` to find the installed skills.
+To install just one skill, replace `'*'` with its name. Omit `--global` only if you
+want to install into the current project.
+
 ## Install
 
 Install all skills with `npx skills@latest add olibartfast/ai-engineering-skills --all`.
 
 Install a specific skill with `npx skills@latest add olibartfast/ai-engineering-skills --skill design-ai-systems --agent codex --yes`.
 
-Install one complete domain with `./scripts/install-ai-systems-skills.sh` or `./scripts/install-ai-coding-workflow-skills.sh`. Pass `--global` or `--agent codex` after the script name to change scope or target. The legacy `./scripts/install-ai-engineering-skills.sh` entry point still installs the original five AI systems skills.
+Install one complete domain with `./scripts/install-ai-systems-skills.sh` or `./scripts/install-ai-coding-workflow-skills.sh`. Pass `--global --agent codex` after either script name for a global Codex install. The legacy `./scripts/install-ai-engineering-skills.sh` entry point still installs the original five AI systems skills.
 
 ## Skill Catalog
 
